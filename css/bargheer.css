@@ -69,3 +69,10 @@ h1:has(.head){
   border: none;
   box-shadow: none;
 }
+
+/*
+ * ensure that the Bargheer portrait on the start page fits nicely into the section and does not break the layout.
+*/
+section.teidiv0 {
+    display: inline-block;
+}
