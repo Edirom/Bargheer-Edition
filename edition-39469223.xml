@@ -30,14 +30,14 @@
                             <name xml:lang="en">Index and Version Information</name>
                         </names>
                     </navigatorItem>                
-                    <navigatorItem targets="xmldb:exist:///db/apps/Bargheer-Edition/texts/text-012.xml" xml:id="navItem-000701" sortNo="4">
+                    <navigatorItem targets="xmldb:exist:///db/apps/Bargheer-Edition/texts/text-012.xml" xml:id="navItem-000702" sortNo="4">
                         <names>
                             <name xml:lang="de">➞ Hilfe</name>
                             <name xml:lang="en">➞ Help</name>
                         </names>
                     </navigatorItem>
                 </navigatorCategory>                
-                <navigatorCategory xml:id="navCategory-0" sortNo="1">
+                <navigatorCategory xml:id="navCategory-01" sortNo="1">
                     <names>
                         <name xml:lang="de">Werk</name>
                         <name xml:lang="en">Work</name>
@@ -475,7 +475,7 @@
                         <name xml:lang="de">Audiomaterial</name>
                         <name xml:lang="en">Audio Material</name>
                     </names>
-                    <navigatorItem targets="xmldb:exist:///db/apps/Bargheer-Edition/texts/text-801.xml" xml:id="navItem-0770n" sortNo="1">
+                    <navigatorItem targets="xmldb:exist:///db/apps/Bargheer-Edition/texts/text-801.xml" xml:id="navItem-0770m" sortNo="1">
                         <names>
                             <name xml:lang="de">Tonaufnahmen der Fiedellieder</name>
                             <name xml:lang="en">Audio Recordings of the Fiedellieder</name>
