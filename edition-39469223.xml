@@ -567,7 +567,7 @@
            </navigatorDefinition>
             <searchWindowConfig/>
             <concordances>
-                <concordance name="taktnavigation_nach_reinschrift">
+                <concordance>
                     <names>
                         <name xml:lang="de">Taktnavigation nach: Reinschrift</name>
                         <name xml:lang="en">Measure Navigation according to: Fair Copy</name>
@@ -924,7 +924,7 @@
                         </group>
                     </groups>
                 </concordance>
-                <concordance name="taktnavigation_nach_urfassung_revision_1">
+                <concordance>
                     <names>
                         <name xml:lang="de">Taktnavigation nach: Urfassung, Revision 1</name>
                         <name xml:lang="en">Measure Navigation according to: Urfassung, Revision 1</name>
@@ -1001,7 +1001,7 @@
                         </group>
                     </groups>
                 </concordance>
-                <concordance name="taktnavigation_nach_urfassung">
+                <concordance>
                     <names>
                         <name xml:lang="de">Taktnavigation nach: Urfassung</name>
                         <name xml:lang="en">Measure Navigation according to: Urfassung</name>
@@ -1078,7 +1078,7 @@
                         </group>
                     </groups>
                 </concordance>
-                <concordance name="taktnavigation_nach_erstniederschrift">
+                <concordance>
                     <names>
                         <name xml:lang="de">Taktnavigation nach: Erstniederschrift</name>
                         <name xml:lang="en">Measure Navigation according to: Erstniederschrift</name>
@@ -1176,7 +1176,7 @@
                         </group>
                     </groups>
                 </concordance>
-                <concordance name="taktnavigation_nach_violinstimme">
+                <concordance>
                     <names>
                         <name xml:lang="de">Taktnavigation nach: Violinstimme</name>
                         <name xml:lang="en">Measure Navigation according to: Violinstimme</name>
@@ -1494,7 +1494,7 @@
                         </group>
                     </groups>
                 </concordance>
-                <concordance name="taktnavigation_nach_kopie_weidig">
+                <concordance>
                     <names>
                         <name xml:lang="de">Taktnavigation nach: Kopie Weidig</name>
                         <name xml:lang="en">Measure navigation after: Copy Weidig</name>
@@ -1749,7 +1749,7 @@
                         </group>
                     </groups>
                 </concordance>
-                <concordance name="taktnavigation_nach_kopie_revision_1 1">
+                <concordance>
                     <names>
                         <name xml:lang="de">Taktnavigation nach: Kopie, Revision 1</name>
                         <name xml:lang="en">Measure navigation after: Copy, Revision 1</name>
@@ -2051,7 +2051,7 @@
                         </group>
                     </groups>
                 </concordance>
-                <concordance name="taktnavigation_nach_reinschrift_revision_1">
+                <concordance>
                     <names>
                         <name xml:lang="de">Taktnavigation nach: Reinschrift, Revision 1</name>
                         <name xml:lang="en">Measure navigation according to: Reinschrift, Revision 1</name>
