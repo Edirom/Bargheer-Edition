@@ -572,7 +572,7 @@
                         <name xml:lang="de">Taktnavigation nach: Reinschrift</name>
                         <name xml:lang="en">Measure Navigation according to: Fair Copy</name>
                     </names>
-                    <groups label="Satz">
+                    <groups>
                         <names>
                             <name xml:lang="de">Satz</name>
                             <name xml:lang="en">Movement</name>
@@ -582,7 +582,7 @@
                                 <name xml:lang="de">Lied 1</name>
                                 <name xml:lang="en">Song 1</name>
                             </names>
-                            <connections label="Takt">
+                            <connections>
                                 <names>
                                     <name xml:lang="de">Takt</name>
                                     <name xml:lang="en">Bar</name>
@@ -647,7 +647,7 @@
                                 <name xml:lang="de">Lied 2</name>
                                 <name xml:lang="en">Song 2</name>
                             </names>
-                            <connections label="Takt">
+                            <connections>
                                 <names>
                                     <name xml:lang="de">Takt</name>
                                     <name xml:lang="en">Bar</name>
@@ -708,7 +708,7 @@
                                 <name xml:lang="de">Lied 3</name>
                                 <name xml:lang="en">Song 3</name>
                             </names>
-                            <connections label="Takt">
+                            <connections>
                                 <names>
                                     <name xml:lang="de">Takt</name>
                                     <name xml:lang="en">Bar</name>
@@ -771,7 +771,7 @@
                                 <name xml:lang="de">Lied 4</name>
                                 <name xml:lang="en">Song 4</name>
                             </names>
-                            <connections label="Takt">
+                            <connections>
                                 <names>
                                     <name xml:lang="de">Takt</name>
                                     <name xml:lang="en">Bar</name>
@@ -830,7 +830,7 @@
                                 <name xml:lang="de">Lied 5</name>
                                 <name xml:lang="en">Song 5</name>
                             </names>
-                            <connections label="Takt">
+                            <connections>
                                 <names>
                                     <name xml:lang="de">Takt</name>
                                     <name xml:lang="en">Bar</name>
@@ -859,7 +859,7 @@
                                 <name xml:lang="de">Lied 6</name>
                                 <name xml:lang="en">Song 6</name>
                             </names>
-                            <connections label="Takt">
+                            <connections>
                                 <names>
                                     <name xml:lang="de">Takt</name>
                                     <name xml:lang="en">Bar</name>
@@ -929,7 +929,7 @@
                         <name xml:lang="de">Taktnavigation nach: Urfassung, Revision 1</name>
                         <name xml:lang="en">Measure Navigation according to: Urfassung, Revision 1</name>
                     </names>
-                    <groups label="Satz">
+                    <groups>
                         <names>
                             <name xml:lang="de">Satz</name>
                             <name xml:lang="en">Movement</name>
@@ -939,7 +939,7 @@
                                 <name xml:lang="de">Lied 6</name>
                                 <name xml:lang="en">Song 6</name>
                             </names>
-                            <connections label="Takt">
+                            <connections>
                                 <names>
                                     <name xml:lang="de">Takt</name>
                                     <name xml:lang="en">Bar</name>
@@ -1006,7 +1006,7 @@
                         <name xml:lang="de">Taktnavigation nach: Urfassung</name>
                         <name xml:lang="en">Measure Navigation according to: Urfassung</name>
                     </names>
-                    <groups label="Satz">
+                    <groups>
                         <names>
                             <name xml:lang="de">Satz</name>
                             <name xml:lang="en">Movement</name>
@@ -1016,7 +1016,7 @@
                                 <name xml:lang="de">Lied 6</name>
                                 <name xml:lang="en">Song 6</name>
                             </names>
-                            <connections label="Takt">
+                            <connections>
                                 <names>
                                     <name xml:lang="de">Takt</name>
                                     <name xml:lang="en">Bar</name>
@@ -1083,7 +1083,7 @@
                         <name xml:lang="de">Taktnavigation nach: Erstniederschrift</name>
                         <name xml:lang="en">Measure Navigation according to: Erstniederschrift</name>
                     </names>
-                    <groups label="Satz">
+                    <groups>
                         <names>
                             <name xml:lang="de">Satz</name>
                             <name xml:lang="en">Movement</name>
@@ -1093,7 +1093,7 @@
                                 <name xml:lang="de">Lied 4</name>
                                 <name xml:lang="en">Song 4</name>
                             </names>
-                            <connections label="Takt">
+                            <connections>
                                 <names>
                                     <name xml:lang="de">Takt</name>
                                     <name xml:lang="en">Bar</name>
@@ -1150,7 +1150,7 @@
                                 <name xml:lang="de">Lied 5</name>
                                 <name xml:lang="en">Song 5</name>
                             </names>
-                            <connections label="Takt">
+                            <connections>
                                 <names>
                                     <name xml:lang="de">Takt</name>
                                     <name xml:lang="en">Bar</name>
@@ -1181,7 +1181,7 @@
                         <name xml:lang="de">Taktnavigation nach: Violinstimme</name>
                         <name xml:lang="en">Measure Navigation according to: Violinstimme</name>
                     </names>
-                    <groups label="Satz">
+                    <groups>
                         <names>
                             <name xml:lang="de">Satz</name>
                             <name xml:lang="en">Movement</name>
@@ -1191,7 +1191,7 @@
                                 <name xml:lang="de">Lied 1</name>
                                 <name xml:lang="en">Song 1</name>
                             </names>
-                            <connections label="Takt">
+                            <connections>
                                 <names>
                                     <name xml:lang="de">Takt</name>
                                     <name xml:lang="en">Bar</name>
@@ -1252,7 +1252,7 @@
                                 <name xml:lang="de">Lied 2</name>
                                 <name xml:lang="en">Song 2</name>
                             </names>
-                            <connections label="Takt">
+                            <connections>
                                 <names>
                                     <name xml:lang="de">Takt</name>
                                     <name xml:lang="en">Bar</name>
@@ -1314,7 +1314,7 @@
                                 <name xml:lang="de">Lied 3</name>
                                 <name xml:lang="en">Song 3</name>
                             </names>
-                            <connections label="Takt">
+                            <connections>
                                 <names>
                                     <name xml:lang="de">Takt</name>
                                     <name xml:lang="en">Bar</name>
@@ -1371,7 +1371,7 @@
                                 <name xml:lang="de">Lied 4</name>
                                 <name xml:lang="en">Song 4</name>
                             </names>
-                            <connections label="Takt">
+                            <connections>
                                 <names>
                                     <name xml:lang="de">Takt</name>
                                     <name xml:lang="en">Bar</name>
@@ -1426,7 +1426,7 @@
                                 <name xml:lang="de">Lied 5</name>
                                 <name xml:lang="en">Song 5</name>
                             </names>
-                            <connections label="Takt">
+                            <connections>
                                 <names>
                                     <name xml:lang="de">Takt</name>
                                     <name xml:lang="en">Bar</name>
@@ -1441,7 +1441,7 @@
                                 <name xml:lang="de">Lied 6</name>
                                 <name xml:lang="en">Song 6</name>
                             </names>
-                            <connections label="Takt">
+                            <connections>
                                 <names>
                                     <name xml:lang="de">Takt</name>
                                     <name xml:lang="en">Bar</name>
@@ -1499,7 +1499,7 @@
                         <name xml:lang="de">Taktnavigation nach: Kopie Weidig</name>
                         <name xml:lang="en">Measure navigation after: Copy Weidig</name>
                     </names>
-                    <groups label="Satz">
+                    <groups>
                         <names>
                             <name xml:lang="de">Satz</name>
                             <name xml:lang="en">Movement</name>
@@ -1509,7 +1509,7 @@
                                 <name xml:lang="de">Lied 1</name>
                                 <name xml:lang="en">Song 1</name>
                             </names>
-                            <connections label="Takt">
+                            <connections>
                                 <names>
                                     <name xml:lang="de">Takt</name>
                                     <name xml:lang="en">Bar</name>
@@ -1573,7 +1573,7 @@
                                 <name xml:lang="de">Lied 2</name>
                                 <name xml:lang="en">Song 2</name>
                             </names>
-                            <connections label="Takt">
+                            <connections>
                                 <names>
                                     <name xml:lang="de">Takt</name>
                                     <name xml:lang="en">Bar</name>
@@ -1629,7 +1629,7 @@
                                 <name xml:lang="de">Lied 3</name>
                                 <name xml:lang="en">Song 3</name>
                             </names>
-                            <connections label="Takt">
+                            <connections>
                                 <names>
                                     <name xml:lang="de">Takt</name>
                                     <name xml:lang="en">Bar</name>
@@ -1687,7 +1687,7 @@
                                 <name xml:lang="de">Lied 6</name>
                                 <name xml:lang="en">Song 6</name>
                             </names>
-                            <connections label="Takt">
+                            <connections>
                                 <names>
                                     <name xml:lang="de">Takt</name>
                                     <name xml:lang="en">Bar</name>
@@ -1754,7 +1754,7 @@
                         <name xml:lang="de">Taktnavigation nach: Kopie, Revision 1</name>
                         <name xml:lang="en">Measure navigation after: Copy, Revision 1</name>
                     </names>
-                    <groups label="Satz">
+                    <groups>
                         <names>
                             <name xml:lang="de">Satz</name>
                             <name xml:lang="en">Movement</name>
@@ -1764,7 +1764,7 @@
                                 <name xml:lang="de">Lied 1</name>
                                 <name xml:lang="en">Song 1</name>
                             </names>
-                            <connections label="Takt">
+                            <connections>
                                 <names>
                                     <name xml:lang="de">Takt</name>
                                     <name xml:lang="en">Bar</name>
@@ -1831,7 +1831,7 @@
                                 <name xml:lang="de">Lied 2</name>
                                 <name xml:lang="en">Song 2</name>
                             </names>
-                            <connections label="Takt">
+                            <connections>
                                 <names>
                                     <name xml:lang="de">Takt</name>
                                     <name xml:lang="en">Bar</name>
@@ -1897,7 +1897,7 @@
                                 <name xml:lang="de">Lied 3</name>
                                 <name xml:lang="en">Song 3</name>
                             </names>
-                            <connections label="Takt">
+                            <connections>
                                 <names>
                                     <name xml:lang="de">Takt</name>
                                     <name xml:lang="en">Bar</name>
@@ -1960,7 +1960,7 @@
                                 <name xml:lang="de">Lied 5</name>
                                 <name xml:lang="en">Song 5</name>
                             </names>
-                            <connections label="Takt">
+                            <connections>
                                 <names>
                                     <name xml:lang="de">Takt</name>
                                     <name xml:lang="en">Bar</name>
@@ -1989,7 +1989,7 @@
                                 <name xml:lang="de">Lied 6</name>
                                 <name xml:lang="en">Song 6</name>
                             </names>
-                            <connections label="Takt">
+                            <connections>
                                 <names>
                                     <name xml:lang="de">Takt</name>
                                     <name xml:lang="en">Bar</name>
@@ -2056,7 +2056,7 @@
                         <name xml:lang="de">Taktnavigation nach: Reinschrift, Revision 1</name>
                         <name xml:lang="en">Measure navigation according to: Reinschrift, Revision 1</name>
                     </names>
-                    <groups label="Satz">
+                    <groups>
                         <names>
                             <name xml:lang="de">Satz</name>
                             <name xml:lang="en">Movement</name>
@@ -2066,7 +2066,7 @@
                                 <name xml:lang="de">Lied 2</name>
                                 <name xml:lang="en">Song 2</name>
                             </names>
-                            <connections label="Takt">
+                            <connections>
                                 <names>
                                     <name xml:lang="de">Takt</name>
                                     <name xml:lang="en">Bar</name>
