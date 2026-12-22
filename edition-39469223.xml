@@ -1671,18 +1671,18 @@
                 </concordance>
                 <concordance name="taktnavigation_nach_kopie_revision_1 1">
                     <names>
-                        <name xml:lang="de" value="Taktnavigation nach: Kopie, Revision 1"/>
-                        <name xml:lang="en" value="Measure navigation after: Copy, Revision 1"/>
+                        <name xml:lang="de">Taktnavigation nach: Kopie, Revision 1</name>
+                        <name xml:lang="en">Measure navigation after: Copy, Revision 1</name>
                     </names>
                     <groups label="Satz">
                         <names>
-                            <name xml:lang="de" value="Satz"/>
-                            <name xml:lang="en" value="Movement"/>
+                            <name xml:lang="de">Satz</name>
+                            <name xml:lang="en">Movement</name>
                         </names>
                         <group>
                             <names>
-                                <name xml:lang="de" value="Lied 1"/>
-                                <name xml:lang="en" value="Song 1"/>
+                                <name xml:lang="de">Lied 1</name>
+                                <name xml:lang="en">Song 1</name>
                             </names>
                             <connections label="Takt">
                                 <connection name="1" plist="xmldb:exist:///db/apps/Bargheer-Edition/sources/sourceA3.xml#edirom_measure_539044dc-d8b6-42a7-8b67-10da08445400 xmldb:exist:///db/apps/Bargheer-Edition/sources/sourceK_s1.xml#edirom_measure_dc81cb4e-b572-4dd7-bd8b-281ca60c83b5 xmldb:exist:///db/apps/Bargheer-Edition/sources/sourceA2_s1.xml#edirom_measure_7c6efed5-3d9c-4bdc-b510-b339b7848d6c xmldb:exist:///db/apps/Bargheer-Edition/sources/sourceK_s2.xml#edirom_measure_63324dd8-fb8f-40b7-b760-052bf92570ae"/>
@@ -1744,8 +1744,8 @@
                         </group>
                         <group>
                             <names>
-                                <name xml:lang="de" value="Lied 2"/>
-                                <name xml:lang="en" value="Song 2"/>
+                                <name xml:lang="de">Lied 2</name>
+                                <name xml:lang="en">Song 2</name>
                             </names>
                             <connections label="Takt">
                                 <connection name="1" plist="xmldb:exist:///db/apps/Bargheer-Edition/sources/sourceA3.xml#edirom_measure_f1d91e24-1870-4f40-a95c-321b7803f352 xmldb:exist:///db/apps/Bargheer-Edition/sources/sourceK_s1.xml#edirom_measure_4ebd8c41-85c8-4e59-864d-ffac398452d6 xmldb:exist:///db/apps/Bargheer-Edition/sources/sourceA2_s1.xml#edirom_measure_36ab3a74-daa3-48d9-a836-8e1eb8573f06 xmldb:exist:///db/apps/Bargheer-Edition/sources/sourceK_s2.xml#edirom_measure_4b54ee17-80b3-4869-af7f-3cfa779d8571 xmldb:exist:///db/apps/Bargheer-Edition/sources/sourceA2_s2.xml#edirom_measure_9101c072-c01b-4a46-bdef-38ed0c3cb0e2"/>
@@ -1806,8 +1806,8 @@
                         </group>
                         <group>
                             <names>
-                                <name xml:lang="de" value="Lied 3"/>
-                                <name xml:lang="en" value="Song 3"/>
+                                <name xml:lang="de">Lied 3</name>
+                                <name xml:lang="en">Song 3</name>
                             </names>
                             <connections label="Takt">
                                 <connection name="1" plist="xmldb:exist:///db/apps/Bargheer-Edition/sources/sourceA3.xml#edirom_measure_4f47adad-d3e7-4595-9e84-5e5d3efe57c2?ediromMultiRest=subMeasure-1 xmldb:exist:///db/apps/Bargheer-Edition/sources/sourceA2_s1.xml#edirom_measure_18496036-a54e-41b9-a346-74228c934189 xmldb:exist:///db/apps/Bargheer-Edition/sources/sourceK_s2.xml#edirom_measure_c7478082-47c6-4af4-b970-0c271347f4be"/>
@@ -1865,8 +1865,8 @@
                         </group>
                         <group>
                             <names>
-                                <name xml:lang="de" value="Lied 5"/>
-                                <name xml:lang="en" value="Song 5"/>
+                                <name xml:lang="de">Lied 5</name>
+                                <name xml:lang="en">Song 5</name>
                             </names>
                             <connections label="Takt">
                                 <connection name="1" plist="xmldb:exist:///db/apps/Bargheer-Edition/sources/sourceEN.xml#edirom_measure_7b11aca8-be4b-49f2-a4a3-912d8d4ed1f9 xmldb:exist:///db/apps/Bargheer-Edition/sources/sourceA3.xml#edirom_measure_995b1b9b-43fa-4d68-8898-377cc01e4b96?ediromMultiRest=subMeasure-1 xmldb:exist:///db/apps/Bargheer-Edition/sources/sourceA2_s1.xml#edirom_measure_75d03024-ddb0-4d54-a843-1b486c6c5e34 xmldb:exist:///db/apps/Bargheer-Edition/sources/sourceK_s2.xml#edirom_measure_390fc5e0-48d8-4190-b3bc-8560de08435a"/>
@@ -1890,8 +1890,8 @@
                         </group>
                         <group>
                             <names>
-                                <name xml:lang="de" value="Lied 6"/>
-                                <name xml:lang="en" value="Song 6"/>
+                                <name xml:lang="de">Lied 6</name>
+                                <name xml:lang="en">Song 6</name>
                             </names>
                             <connections label="Takt">
                                 <connection name="1" plist="xmldb:exist:///db/apps/Bargheer-Edition/sources/sourceA1_s2.xml#edirom_measure_041b4e78-fbb6-4ce1-afb9-7f2ef60e2ef4 xmldb:exist:///db/apps/Bargheer-Edition/sources/sourceA1_s1.xml#edirom_measure_a529b842-2829-4641-b82f-8e20e9465944 xmldb:exist:///db/apps/Bargheer-Edition/sources/sourceA3.xml#edirom_measure_a092b5b3-fc6a-4f13-b0b8-bc0ac91ff52a xmldb:exist:///db/apps/Bargheer-Edition/sources/sourceA2_s1.xml#edirom_measure_532b1a7e-c28b-474c-96ad-bc68ec1b64e4 xmldb:exist:///db/apps/Bargheer-Edition/sources/sourceK_s2.xml#edirom_measure_cba5ebaf-6d31-4319-8f40-5d4896eb201e xmldb:exist:///db/apps/Bargheer-Edition/sources/sourceK_s1.xml#edirom_measure_b13d31e2-067e-4b17-8789-c1e198791ffa"/>
@@ -1953,18 +1953,18 @@
                 </concordance>
                 <concordance name="taktnavigation_nach_reinschrift_revision_1">
                     <names>
-                        <name xml:lang="de" value="Taktnavigation nach: Reinschrift, Revision 1"/>
-                        <name xml:lang="en" value="Measure navigation according to: Reinschrift, Revision 1"/>
+                        <name xml:lang="de">Taktnavigation nach: Reinschrift, Revision 1</name>
+                        <name xml:lang="en">Measure navigation according to: Reinschrift, Revision 1</name>
                     </names>
                     <groups label="Satz">
                         <names>
-                            <name xml:lang="de" value="Satz"/>
-                            <name xml:lang="en" value="Movement"/>
+                            <name xml:lang="de">Satz</name>
+                            <name xml:lang="en">Movement</name>
                         </names>
                         <group>
                             <names>
-                                <name xml:lang="de" value="Lied 2"/>
-                                <name xml:lang="en" value="Song 2"/>
+                                <name xml:lang="de">Lied 2</name>
+                                <name xml:lang="en">Song 2</name>
                             </names>
                             <connections label="Takt">
                                 <connection name="1" plist="xmldb:exist:///db/apps/Bargheer-Edition/sources/sourceA3.xml#edirom_measure_f1d91e24-1870-4f40-a95c-321b7803f352 xmldb:exist:///db/apps/Bargheer-Edition/sources/sourceK_s1.xml#edirom_measure_4ebd8c41-85c8-4e59-864d-ffac398452d6 xmldb:exist:///db/apps/Bargheer-Edition/sources/sourceA2_s1.xml#edirom_measure_36ab3a74-daa3-48d9-a836-8e1eb8573f06 xmldb:exist:///db/apps/Bargheer-Edition/sources/sourceK_s2.xml#edirom_measure_4b54ee17-80b3-4869-af7f-3cfa779d8571 xmldb:exist:///db/apps/Bargheer-Edition/sources/sourceA2_s2.xml#edirom_measure_9101c072-c01b-4a46-bdef-38ed0c3cb0e2"/>
