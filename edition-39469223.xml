@@ -1436,6 +1436,10 @@
                         <name xml:lang="en">Measure navigation after: Copy Weidig</name>
                     </names>
                     <groups label="Satz">
+                        <names>
+                            <name xml:lang="de">Satz</name>
+                            <name xml:lang="en">Movement</name>
+                        </names>
                         <group>
                             <names>
                                 <name xml:lang="de">Lied 1</name>
