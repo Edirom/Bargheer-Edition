@@ -9,9 +9,13 @@
       <fileDesc>
          <titleStmt>
             <title>Kopie Weidig</title>
-            <p>Der ursprüngliche Text der im Original überklebten Stellen ist in dieser Ansicht durch Neusatz auf gleichartig eingefärbtem Papieruntergrund ersetzt.</p>
          </titleStmt>
          <pubStmt/>
+         <notesStmt>
+            <annot>
+               <p>Der ursprüngliche Text der im Original überklebten Stellen ist in dieser Ansicht durch Neusatz auf gleichartig eingefärbtem Papieruntergrund ersetzt.</p>
+            </annot>
+         </notesStmt>
       </fileDesc>
       <encodingDesc>
          <appInfo>
@@ -26,8 +30,12 @@
             <identifier type="siglum">K_s1</identifier>
             <titleStmt>
                <title>Kopie Weidig</title>
-               <p>Der ursprüngliche Text der im Original überklebten Stellen ist in dieser Ansicht durch Neusatz auf gleichartig eingefärbtem Papieruntergrund ersetzt.</p>
             </titleStmt>
+            <notesStmt>
+               <annot>
+                  <p>Der ursprüngliche Text der im Original überklebten Stellen ist in dieser Ansicht durch Neusatz auf gleichartig eingefärbtem Papieruntergrund ersetzt.</p>
+               </annot>
+            </notesStmt>
             <relationList>
                <relation rel="isEmbodimentOf"
                          target="xmldb:exist:///db/apps/Bargheer-Edition/works/edirom_work_2c574d8e-fbb7-44b6-bc73-f1b5715621e8.xml#edirom_work_2c574d8e-fbb7-44b6-bc73-f1b5715621e8_exp1"/>
