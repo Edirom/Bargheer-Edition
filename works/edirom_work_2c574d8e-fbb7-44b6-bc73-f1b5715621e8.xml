@@ -2505,9 +2505,13 @@
             </notesStmt>
             <expressionList>
                <expression label="Erstfassung"
-                           xml:id="edirom_work_2c574d8e-fbb7-44b6-bc73-f1b5715621e8_exp1"/>
+                           xml:id="edirom_work_2c574d8e-fbb7-44b6-bc73-f1b5715621e8_exp1">
+                  <title>Erstfassung</title>
+               </expression>
                <expression label="Erste Überarbeitung"
-                           xml:id="edirom_work_2c574d8e-fbb7-44b6-bc73-f1b5715621e8_exp2"/>
+                           xml:id="edirom_work_2c574d8e-fbb7-44b6-bc73-f1b5715621e8_exp2">
+                  <title>Erste Überarbeitung</title>
+               </expression>
             </expressionList>
          </work>
       </workList>
