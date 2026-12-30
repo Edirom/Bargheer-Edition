@@ -1,0 +1,493 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  METS/MODS description of the Bargheer edition as a whole (profile v0.1, see
+  https://github.com/Edirom/Edirom-Online/pull/737 and https://github.com/Edirom/Edirom-Online/issues/685).
+  Edition-wide metadata (title, editors, licence, version) is kept here; works, sources and texts are
+  described in their own MEI/TEI files and only referenced. Navigator, concordances and preferences stay
+  in the Edirom edition file (fileGrp EDIROM-CONFIG). The logical structure follows the navigator; texts
+  that are only linked from other texts are listed in the fileSec but not in the structure.
+-->
+<mets:mets xmlns:mets="http://www.loc.gov/METS/" xmlns:mods="http://www.loc.gov/mods/v3"
+   xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+   xsi:schemaLocation="http://www.loc.gov/METS/ http://www.loc.gov/standards/mets/mets.xsd http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/mods.xsd"
+   TYPE="edirom-edition" LABEL="Carl Louis Bargheer: Fiedellieder">
+   <mets:metsHdr CREATEDATE="2026-12-30T00:00:00">
+      <mets:agent ROLE="CREATOR" TYPE="ORGANIZATION"><mets:name>Virtueller Forschungsverbund Edirom (ViFE)</mets:name></mets:agent>
+   </mets:metsHdr>
+   <mets:dmdSec ID="DMD_EDITION">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo><mods:title>Carl Louis Bargheer: Fiedellieder</mods:title></mods:titleInfo>
+               <mods:name type="personal">
+                  <mods:namePart type="family">Delinikolov</mods:namePart>
+                  <mods:namePart type="given">Kostadin</mods:namePart>
+                  <mods:displayForm>Delinikolov, Kostadin</mods:displayForm>
+                  <mods:role><mods:roleTerm authority="marcrelator" type="code">edt</mods:roleTerm></mods:role>
+               </mods:name>
+               <mods:name type="personal">
+                  <mods:namePart type="family">Fukerider</mods:namePart>
+                  <mods:namePart type="given">Andreas</mods:namePart>
+                  <mods:displayForm>Fukerider, Andreas</mods:displayForm>
+                  <mods:role><mods:roleTerm authority="marcrelator" type="code">edt</mods:roleTerm></mods:role>
+               </mods:name>
+               <mods:name type="personal">
+                  <mods:namePart type="family">Iffland</mods:namePart>
+                  <mods:namePart type="given">Joachim</mods:namePart>
+                  <mods:displayForm>Iffland, Joachim</mods:displayForm>
+                  <mods:nameIdentifier type="orcid">https://orcid.org/0009-0009-1272-3859</mods:nameIdentifier>
+                  <mods:role><mods:roleTerm authority="marcrelator" type="code">edt</mods:roleTerm></mods:role>
+               </mods:name>
+               <mods:name type="personal">
+                  <mods:namePart type="family">Mo</mods:namePart>
+                  <mods:namePart type="given">Ran</mods:namePart>
+                  <mods:displayForm>Mo, Ran</mods:displayForm>
+                  <mods:nameIdentifier type="orcid">https://orcid.org/0000-0002-4087-0161</mods:nameIdentifier>
+                  <mods:role><mods:roleTerm authority="marcrelator" type="code">edt</mods:roleTerm></mods:role>
+               </mods:name>
+               <mods:name type="personal">
+                  <mods:namePart type="family">Aquavella-Rauch</mods:namePart>
+                  <mods:namePart type="given">Stefanie</mods:namePart>
+                  <mods:displayForm>Aquavella-Rauch, Stefanie</mods:displayForm>
+                  <mods:nameIdentifier type="orcid">https://orcid.org/0000-0003-2743-7416</mods:nameIdentifier>
+                  <mods:role><mods:roleTerm authority="marcrelator" type="code">edt</mods:roleTerm></mods:role>
+               </mods:name>
+               <mods:name type="personal">
+                  <mods:namePart type="family">Seipelt</mods:namePart>
+                  <mods:namePart type="given">Agnes</mods:namePart>
+                  <mods:displayForm>Seipelt, Agnes</mods:displayForm>
+                  <mods:nameIdentifier type="orcid">https://orcid.org/0000-0002-4250-6937</mods:nameIdentifier>
+                  <mods:role><mods:roleTerm authority="marcrelator" type="code">edt</mods:roleTerm></mods:role>
+               </mods:name>
+               <mods:name type="personal">
+                  <mods:namePart type="family">Veit</mods:namePart>
+                  <mods:namePart type="given">Joachim</mods:namePart>
+                  <mods:displayForm>Veit, Joachim</mods:displayForm>
+                  <mods:nameIdentifier type="orcid">https://orcid.org/0000-0003-2657-4072</mods:nameIdentifier>
+                  <mods:role><mods:roleTerm authority="marcrelator" type="code">edt</mods:roleTerm></mods:role>
+               </mods:name>
+               <mods:name type="personal">
+                  <mods:namePart type="family">Kepper</mods:namePart>
+                  <mods:namePart type="given">Johannes</mods:namePart>
+                  <mods:displayForm>Kepper, Johannes</mods:displayForm>
+                  <mods:nameIdentifier type="orcid">https://orcid.org/0000-0003-4891-260X</mods:nameIdentifier>
+                  <mods:role><mods:roleTerm authority="marcrelator" type="code">ctb</mods:roleTerm></mods:role>
+               </mods:name>
+               <mods:name type="personal">
+                  <mods:namePart type="family">Röwenstrunk</mods:namePart>
+                  <mods:namePart type="given">Daniel</mods:namePart>
+                  <mods:displayForm>Röwenstrunk, Daniel</mods:displayForm>
+                  <mods:nameIdentifier type="orcid">https://orcid.org/0000-0001-6271-2095</mods:nameIdentifier>
+                  <mods:role><mods:roleTerm authority="marcrelator" type="code">ctb</mods:roleTerm></mods:role>
+               </mods:name>
+               <mods:name type="personal">
+                  <mods:namePart type="family">Bohl</mods:namePart>
+                  <mods:namePart type="given">Benjamin Wolff</mods:namePart>
+                  <mods:displayForm>Bohl, Benjamin Wolff</mods:displayForm>
+                  <mods:nameIdentifier type="orcid">https://orcid.org/0000-0001-7217-9167</mods:nameIdentifier>
+                  <mods:role><mods:roleTerm authority="marcrelator" type="code">ctb</mods:roleTerm></mods:role>
+               </mods:name>
+               <mods:name type="personal">
+                  <mods:namePart type="family">Hartwig</mods:namePart>
+                  <mods:namePart type="given">Maja</mods:namePart>
+                  <mods:displayForm>Hartwig, Maja</mods:displayForm>
+                  <mods:role><mods:roleTerm authority="marcrelator" type="code">mrk</mods:roleTerm></mods:role>
+               </mods:name>
+               <mods:name type="personal">
+                  <mods:namePart type="family">Richts-Matthaei</mods:namePart>
+                  <mods:namePart type="given">Kristina</mods:namePart>
+                  <mods:displayForm>Richts-Matthaei, Kristina</mods:displayForm>
+                  <mods:nameIdentifier type="orcid">https://orcid.org/0000-0001-8569-1995</mods:nameIdentifier>
+                  <mods:role><mods:roleTerm authority="marcrelator" type="code">mrk</mods:roleTerm></mods:role>
+               </mods:name>
+               <mods:name type="personal">
+                  <mods:namePart type="family">Jettka</mods:namePart>
+                  <mods:namePart type="given">Daniel</mods:namePart>
+                  <mods:displayForm>Jettka, Daniel</mods:displayForm>
+                  <mods:nameIdentifier type="orcid">https://orcid.org/0000-0002-2375-2227</mods:nameIdentifier>
+                  <mods:role><mods:roleTerm authority="marcrelator" type="code">ctb</mods:roleTerm></mods:role>
+               </mods:name>
+               <mods:name type="personal">
+                  <mods:namePart type="family">Stadler</mods:namePart>
+                  <mods:namePart type="given">Peter</mods:namePart>
+                  <mods:displayForm>Stadler, Peter</mods:displayForm>
+                  <mods:nameIdentifier type="orcid">https://orcid.org/0000-0002-2544-1481</mods:nameIdentifier>
+                  <mods:role><mods:roleTerm authority="marcrelator" type="code">ctb</mods:roleTerm></mods:role>
+               </mods:name>
+               <mods:name type="personal">
+                  <mods:namePart type="family">Herold</mods:namePart>
+                  <mods:namePart type="given">Kristin</mods:namePart>
+                  <mods:displayForm>Herold, Kristin</mods:displayForm>
+                  <mods:nameIdentifier type="orcid">https://orcid.org/0000-0003-2915-353X</mods:nameIdentifier>
+                  <mods:role><mods:roleTerm authority="marcrelator" type="code">ctb</mods:roleTerm></mods:role>
+               </mods:name>
+               <mods:typeOfResource>mixed material</mods:typeOfResource>
+               <mods:originInfo>
+                  <mods:publisher>Virtueller Forschungsverbund Edirom</mods:publisher>
+                  <mods:dateIssued encoding="w3cdtf">2024-02-15</mods:dateIssued>
+                  <mods:edition>v2024.2</mods:edition>
+               </mods:originInfo>
+               <mods:language><mods:languageTerm authority="iso639-2b" type="code">ger</mods:languageTerm></mods:language>
+               <mods:abstract lang="ger">Die vorliegende Edition der Bargheer Fiedellieder entstand aus einer Zusammenarbeit des Musikwissenschaftlichen Seminars Detmold/Paderborn mit der Lippischen Landesbibliothek Detmold und dem Landesarchiv NRW, Abteilung Ostwestfalen-Lippe. Sie wurde mit Hilfe von TextGrid vorbereitet und in der technischen Konzeption und Umsetzung vom DFG-Projekt Edirom betreut.</mods:abstract>
+               <mods:accessCondition type="use and reproduction" xlink:href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</mods:accessCondition>
+               <mods:identifier type="doi">10.5281/zenodo.18315234</mods:identifier>
+               <mods:location>
+                  <mods:url usage="primary">https://bargheer.edirom.de/</mods:url>
+                  <mods:url displayLabel="Repository">https://github.com/Edirom/Bargheer-Edition</mods:url>
+               </mods:location>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:fileSec>
+      <mets:fileGrp USE="EDIROM-CONFIG">
+         <mets:file ID="FILE_edition_39469223" MIMETYPE="application/xml"><mets:FLocat LOCTYPE="URL" xlink:href="edition-39469223.xml"/></mets:file>
+         <mets:file ID="FILE_prefs" MIMETYPE="application/xml"><mets:FLocat LOCTYPE="URL" xlink:href="prefs.xml"/></mets:file>
+      </mets:fileGrp>
+      <mets:fileGrp USE="WORK">
+         <mets:file ID="FILE_works_edirom_work_2c574d8e_fbb7_44b6_bc73_f1b5715621e8" MIMETYPE="application/mei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="works/edirom_work_2c574d8e-fbb7-44b6-bc73-f1b5715621e8.xml"/></mets:file>
+      </mets:fileGrp>
+      <mets:fileGrp USE="SOURCE">
+         <mets:file ID="FILE_sources_sourceA1_s1" MIMETYPE="application/mei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="sources/sourceA1_s1.xml"/></mets:file>
+         <mets:file ID="FILE_sources_sourceA1_s2" MIMETYPE="application/mei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="sources/sourceA1_s2.xml"/></mets:file>
+         <mets:file ID="FILE_sources_sourceA2_s1" MIMETYPE="application/mei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="sources/sourceA2_s1.xml"/></mets:file>
+         <mets:file ID="FILE_sources_sourceA2_s2" MIMETYPE="application/mei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="sources/sourceA2_s2.xml"/></mets:file>
+         <mets:file ID="FILE_sources_sourceA3" MIMETYPE="application/mei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="sources/sourceA3.xml"/></mets:file>
+         <mets:file ID="FILE_sources_sourceEN" MIMETYPE="application/mei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="sources/sourceEN.xml"/></mets:file>
+         <mets:file ID="FILE_sources_sourceK_s1" MIMETYPE="application/mei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="sources/sourceK_s1.xml"/></mets:file>
+         <mets:file ID="FILE_sources_sourceK_s2" MIMETYPE="application/mei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="sources/sourceK_s2.xml"/></mets:file>
+      </mets:fileGrp>
+      <mets:fileGrp USE="EDITION">
+         <mets:file ID="FILE_sources_neusatz" MIMETYPE="application/mei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="sources/neusatz.xml"/></mets:file>
+      </mets:fileGrp>
+      <mets:fileGrp USE="TEXT">
+         <mets:file ID="FILE_texts_text_001" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-001.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_002" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-002.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_003" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-003.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_004" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-004.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_005" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-005.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_006" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-006.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_007" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-007.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_008" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-008.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_009" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-009.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_01" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-01.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_010" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-010.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_011" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-011.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_012" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-012.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_02" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-02.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_03" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-03.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_04" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-04.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_05" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-05.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_06" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-06.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_060" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-060.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_07" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-07.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_080" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-080.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_081" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-081.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_082" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-082.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_083" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-083.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_084" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-084.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_085" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-085.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_086" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-086.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_087" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-087.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_088" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-088.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_089" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-089.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_09" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-09.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_090" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-090.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_091" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-091.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_092" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-092.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_093" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-093.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_094" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-094.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_095" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-095.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_1001" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-1001.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_1002" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-1002.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_1003" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-1003.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_1004" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-1004.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_1005" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-1005.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_1006" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-1006.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_1007" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-1007.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_1008" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-1008.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_1009" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-1009.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_1010" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-1010.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_1011" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-1011.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_1012" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-1012.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_1013" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-1013.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_1014" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-1014.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_1015" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-1015.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_1016" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-1016.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_1017" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-1017.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_1018" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-1018.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_1019" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-1019.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_1020" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-1020.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_1021" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-1021.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_1022" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-1022.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_1023" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-1023.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_1024" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-1024.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_1025" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-1025.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_1026" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-1026.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_11" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-11.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_12" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-12.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_13" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-13.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2001" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2001.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2006" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2006.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2007" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2007.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2008" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2008.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2009" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2009.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2010" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2010.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2011" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2011.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2012" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2012.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2013" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2013.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2014" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2014.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2015" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2015.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2016" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2016.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2017" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2017.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2018" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2018.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2019" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2019.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2020" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2020.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2021" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2021.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2022" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2022.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2023" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2023.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2024" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2024.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2025" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2025.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2026" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2026.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2027" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2027.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2028" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2028.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2029" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2029.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2030" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2030.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2031" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2031.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2032" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2032.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2033" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2033.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2034" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2034.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2035" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2035.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2036" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2036.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2037" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2037.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2038" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2038.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2039" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2039.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2040" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2040.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2041" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2041.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2042" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2042.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2043" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2043.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_2044" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-2044.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_22" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-22.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_23" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-23.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_24" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-24.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_25" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-25.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_26" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-26.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_27" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-27.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_28" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-28.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_29" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-29.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_30" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-30.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_31" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-31.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_32" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-32.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_33" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-33.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_34" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-34.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_35" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-35.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_36" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-36.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_37" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-37.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_38" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-38.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_39" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-39.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_40" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-40.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_41" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-41.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_43" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-43.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_45" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-45.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_52" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-52.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_801" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-801.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_900" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-900.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_901" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-901.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_902" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-902.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_903" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-903.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_904" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-904.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_905" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-905.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_906" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-906.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_907" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-907.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_908" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-908.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_909" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-909.xml"/></mets:file>
+         <mets:file ID="FILE_texts_text_910" MIMETYPE="application/tei+xml"><mets:FLocat LOCTYPE="URL" xlink:href="texts/text-910.xml"/></mets:file>
+      </mets:fileGrp>
+      <mets:fileGrp USE="RECORDING">
+         <mets:file ID="FILE_audio_mp3_01_Bargheer" MIMETYPE="audio/mpeg"><mets:FLocat LOCTYPE="URL" xlink:href="audio/mp3/01_Bargheer.mp3"/></mets:file>
+         <mets:file ID="FILE_audio_mp3_02_Bargheer" MIMETYPE="audio/mpeg"><mets:FLocat LOCTYPE="URL" xlink:href="audio/mp3/02_Bargheer.mp3"/></mets:file>
+         <mets:file ID="FILE_audio_mp3_03_Bargheer" MIMETYPE="audio/mpeg"><mets:FLocat LOCTYPE="URL" xlink:href="audio/mp3/03_Bargheer.mp3"/></mets:file>
+         <mets:file ID="FILE_audio_mp3_04_Bargheer" MIMETYPE="audio/mpeg"><mets:FLocat LOCTYPE="URL" xlink:href="audio/mp3/04_Bargheer.mp3"/></mets:file>
+         <mets:file ID="FILE_audio_mp3_05_Bargheer" MIMETYPE="audio/mpeg"><mets:FLocat LOCTYPE="URL" xlink:href="audio/mp3/05_Bargheer.mp3"/></mets:file>
+         <mets:file ID="FILE_audio_mp3_06_Bargheer" MIMETYPE="audio/mpeg"><mets:FLocat LOCTYPE="URL" xlink:href="audio/mp3/06_Bargheer.mp3"/></mets:file>
+         <mets:file ID="FILE_audio_mp3_07_Bargheer" MIMETYPE="audio/mpeg"><mets:FLocat LOCTYPE="URL" xlink:href="audio/mp3/07_Bargheer.mp3"/></mets:file>
+         <mets:file ID="FILE_audio_mp3_08_Bargheer" MIMETYPE="audio/mpeg"><mets:FLocat LOCTYPE="URL" xlink:href="audio/mp3/08_Bargheer.mp3"/></mets:file>
+         <mets:file ID="FILE_audio_mp3_09_Bargheer" MIMETYPE="audio/mpeg"><mets:FLocat LOCTYPE="URL" xlink:href="audio/mp3/09_Bargheer.mp3"/></mets:file>
+         <mets:file ID="FILE_audio_mp3_10_Bargheer" MIMETYPE="audio/mpeg"><mets:FLocat LOCTYPE="URL" xlink:href="audio/mp3/10_Bargheer.mp3"/></mets:file>
+         <mets:file ID="FILE_audio_ogg_01_Bargheer" MIMETYPE="audio/ogg"><mets:FLocat LOCTYPE="URL" xlink:href="audio/ogg/01_Bargheer.ogg"/></mets:file>
+         <mets:file ID="FILE_audio_ogg_02_Bargheer" MIMETYPE="audio/ogg"><mets:FLocat LOCTYPE="URL" xlink:href="audio/ogg/02_Bargheer.ogg"/></mets:file>
+         <mets:file ID="FILE_audio_ogg_03_Bargheer" MIMETYPE="audio/ogg"><mets:FLocat LOCTYPE="URL" xlink:href="audio/ogg/03_Bargheer.ogg"/></mets:file>
+         <mets:file ID="FILE_audio_ogg_04_Bargheer" MIMETYPE="audio/ogg"><mets:FLocat LOCTYPE="URL" xlink:href="audio/ogg/04_Bargheer.ogg"/></mets:file>
+         <mets:file ID="FILE_audio_ogg_05_Bargheer" MIMETYPE="audio/ogg"><mets:FLocat LOCTYPE="URL" xlink:href="audio/ogg/05_Bargheer.ogg"/></mets:file>
+         <mets:file ID="FILE_audio_ogg_06_Bargheer" MIMETYPE="audio/ogg"><mets:FLocat LOCTYPE="URL" xlink:href="audio/ogg/06_Bargheer.ogg"/></mets:file>
+         <mets:file ID="FILE_audio_ogg_07_Bargheer" MIMETYPE="audio/ogg"><mets:FLocat LOCTYPE="URL" xlink:href="audio/ogg/07_Bargheer.ogg"/></mets:file>
+         <mets:file ID="FILE_audio_ogg_08_Bargheer" MIMETYPE="audio/ogg"><mets:FLocat LOCTYPE="URL" xlink:href="audio/ogg/08_Bargheer.ogg"/></mets:file>
+         <mets:file ID="FILE_audio_ogg_09_Bargheer" MIMETYPE="audio/ogg"><mets:FLocat LOCTYPE="URL" xlink:href="audio/ogg/09_Bargheer.ogg"/></mets:file>
+         <mets:file ID="FILE_audio_ogg_10_Bargheer" MIMETYPE="audio/ogg"><mets:FLocat LOCTYPE="URL" xlink:href="audio/ogg/10_Bargheer.ogg"/></mets:file>
+      </mets:fileGrp>
+   </mets:fileSec>
+   <mets:structMap TYPE="LOGICAL">
+      <mets:div ID="LOG_EDITION" TYPE="edition" DMDID="DMD_EDITION" LABEL="Carl Louis Bargheer: Fiedellieder">
+         <mets:fptr FILEID="FILE_edition_39469223"/>
+         <mets:fptr FILEID="FILE_prefs"/>
+         <mets:div ID="LOG_WORK_1" ORDER="1" TYPE="work" LABEL="Fiedellieder für Bariton, Violine und Klavier nach Texten von Theodor Storm">
+            <mets:fptr FILEID="FILE_works_edirom_work_2c574d8e_fbb7_44b6_bc73_f1b5715621e8"/>
+            <mets:div ID="LOG_SECTION_1" ORDER="1" TYPE="section" LABEL="Einführung">
+               <mets:div ID="LOG_SECTION_1_1" ORDER="1" TYPE="text" LABEL="Zu dieser Website">
+                  <mets:fptr FILEID="FILE_texts_text_01"/>
+               </mets:div>
+               <mets:div ID="LOG_SECTION_1_2" ORDER="2" TYPE="text" LABEL="Aktuelles">
+                  <mets:fptr FILEID="FILE_texts_text_001"/>
+               </mets:div>
+               <mets:div ID="LOG_SECTION_1_3" ORDER="3" TYPE="text" LABEL="Register und Versionsinfos">
+                  <mets:fptr FILEID="FILE_texts_text_011"/>
+               </mets:div>
+               <mets:div ID="LOG_SECTION_1_4" ORDER="4" TYPE="text" LABEL="➞ Hilfe">
+                  <mets:fptr FILEID="FILE_texts_text_012"/>
+               </mets:div>
+            </mets:div>
+            <mets:div ID="LOG_SECTION_2" ORDER="2" TYPE="section" LABEL="Werk">
+               <mets:div ID="LOG_SECTION_2_1" ORDER="1" TYPE="text" LABEL="Fiedellieder">
+                  <mets:fptr FILEID="FILE_texts_text_009"/>
+               </mets:div>
+            </mets:div>
+            <mets:div ID="LOG_SECTION_3" ORDER="3" TYPE="section" LABEL="Quellen">
+               <mets:div ID="LOG_SECTION_3_1" ORDER="1" TYPE="source" LABEL="Urfassung (Nr. 6): A1">
+                  <mets:fptr FILEID="FILE_sources_sourceA1_s1"/>
+               </mets:div>
+               <mets:div ID="LOG_SECTION_3_2" ORDER="2" TYPE="source" LABEL="Urfassung (Nr. 6), Revision: A1-2">
+                  <mets:fptr FILEID="FILE_sources_sourceA1_s2"/>
+               </mets:div>
+               <mets:div ID="LOG_SECTION_3_3" ORDER="3" TYPE="source" LABEL="Kopie Weidig (Nr. 1-3, 6): K">
+                  <mets:fptr FILEID="FILE_sources_sourceK_s1"/>
+               </mets:div>
+               <mets:div ID="LOG_SECTION_3_4" ORDER="4" TYPE="source" LABEL="Kopie Weidig, Revision: K-2">
+                  <mets:fptr FILEID="FILE_sources_sourceK_s2"/>
+               </mets:div>
+               <mets:div ID="LOG_SECTION_3_5" ORDER="5" TYPE="source" LABEL="Erstniederschrift Nr. 4-5: KA-en">
+                  <mets:fptr FILEID="FILE_sources_sourceEN"/>
+               </mets:div>
+               <mets:div ID="LOG_SECTION_3_6" ORDER="6" TYPE="source" LABEL="Autogr. Reinschrift (Nr. 1-6): A2">
+                  <mets:fptr FILEID="FILE_sources_sourceA2_s1"/>
+               </mets:div>
+               <mets:div ID="LOG_SECTION_3_7" ORDER="7" TYPE="source" LABEL="Autogr. Reinschrift, Revision: A2-2">
+                  <mets:fptr FILEID="FILE_sources_sourceA2_s2"/>
+               </mets:div>
+               <mets:div ID="LOG_SECTION_3_8" ORDER="8" TYPE="source" LABEL="Violinstimme (Nr. 1-6): A3">
+                  <mets:fptr FILEID="FILE_sources_sourceA3"/>
+               </mets:div>
+               <mets:div ID="LOG_SECTION_3_9" ORDER="9" TYPE="edition" LABEL="Neusatz: ED">
+                  <mets:fptr FILEID="FILE_sources_neusatz"/>
+               </mets:div>
+            </mets:div>
+            <mets:div ID="LOG_SECTION_4" ORDER="4" TYPE="section" LABEL="Liedtexte">
+               <mets:div ID="LOG_SECTION_4_1" ORDER="1" TYPE="text" LABEL="Sonnenkind">
+                  <mets:fptr FILEID="FILE_texts_text_03"/>
+               </mets:div>
+               <mets:div ID="LOG_SECTION_4_2" ORDER="2" TYPE="text" LABEL="Textausgaben Überblick">
+                  <mets:fptr FILEID="FILE_texts_text_1002"/>
+               </mets:div>
+               <mets:div ID="LOG_SECTION_4_3" ORDER="3" TYPE="text" LABEL="Storm, Fiedellieder-Fassungen">
+                  <mets:fptr FILEID="FILE_texts_text_004"/>
+               </mets:div>
+               <mets:div ID="LOG_SECTION_4_4" ORDER="4" TYPE="text" LABEL="Bargheer, Fiedelliedertexte">
+                  <mets:fptr FILEID="FILE_texts_text_060"/>
+               </mets:div>
+            </mets:div>
+            <mets:div ID="LOG_SECTION_5" ORDER="5" TYPE="section" LABEL="Kritischer Bericht">
+               <mets:div ID="LOG_SECTION_5_1" ORDER="1" TYPE="text" LABEL="Entstehung">
+                  <mets:fptr FILEID="FILE_texts_text_05"/>
+               </mets:div>
+               <mets:div ID="LOG_SECTION_5_2" ORDER="2" TYPE="text" LABEL="Quellenbeschreibung">
+                  <mets:fptr FILEID="FILE_texts_text_06"/>
+               </mets:div>
+               <mets:div ID="LOG_SECTION_5_3" ORDER="3" TYPE="text" LABEL="Zur Edition">
+                  <mets:fptr FILEID="FILE_texts_text_02"/>
+               </mets:div>
+               <mets:div ID="LOG_SECTION_5_4" ORDER="4" TYPE="annotations" LABEL="Variantenverzeichnis">
+                  <mets:fptr FILEID="FILE_works_edirom_work_2c574d8e_fbb7_44b6_bc73_f1b5715621e8"/>
+               </mets:div>
+            </mets:div>
+            <mets:div ID="LOG_SECTION_6" ORDER="6" TYPE="section" LABEL="Biographisches">
+               <mets:div ID="LOG_SECTION_6_1" ORDER="1" TYPE="text" LABEL="Zu Bargheer">
+                  <mets:fptr FILEID="FILE_texts_text_006"/>
+               </mets:div>
+               <mets:div ID="LOG_SECTION_6_2" ORDER="2" TYPE="text" LABEL="Sonstige Biographien">
+                  <mets:fptr FILEID="FILE_texts_text_007"/>
+               </mets:div>
+            </mets:div>
+            <mets:div ID="LOG_SECTION_7" ORDER="7" TYPE="section" LABEL="Handschriftliche Dokumente">
+               <mets:div ID="LOG_SECTION_7_1" ORDER="1" TYPE="text" LABEL="D-DT (Lippische Landesbibliothek)">
+                  <mets:fptr FILEID="FILE_texts_text_002"/>
+               </mets:div>
+               <mets:div ID="LOG_SECTION_7_2" ORDER="2" TYPE="text" LABEL="D-DTsta (Landesarchiv)">
+                  <mets:fptr FILEID="FILE_texts_text_003"/>
+               </mets:div>
+               <mets:div ID="LOG_SECTION_7_3" ORDER="3" TYPE="text" LABEL="Sonstige Institutionen">
+                  <mets:fptr FILEID="FILE_texts_text_010"/>
+               </mets:div>
+            </mets:div>
+            <mets:div ID="LOG_SECTION_8" ORDER="8" TYPE="section" LABEL="Gedruckte Materialien">
+               <mets:div ID="LOG_SECTION_8_1" ORDER="1" TYPE="text" LABEL="Übersicht über die Materialien">
+                  <mets:fptr FILEID="FILE_texts_text_005"/>
+               </mets:div>
+            </mets:div>
+            <mets:div ID="LOG_SECTION_9" ORDER="9" TYPE="section" LABEL="Musikalien">
+               <mets:div ID="LOG_SECTION_9_1" ORDER="1" TYPE="text" LABEL="Übersicht sonstiger Musikalien">
+                  <mets:fptr FILEID="FILE_texts_text_1022"/>
+               </mets:div>
+            </mets:div>
+            <mets:div ID="LOG_SECTION_10" ORDER="10" TYPE="section" LABEL="Audiomaterial">
+               <mets:div ID="LOG_SECTION_10_1" ORDER="1" TYPE="text" LABEL="Tonaufnahmen der Fiedellieder">
+                  <mets:fptr FILEID="FILE_texts_text_801"/>
+                  <mets:div ID="LOG_SECTION_10_1_1" ORDER="1" TYPE="recording" LABEL='Nr. 1: "Wenn mir unterm Fiedelbogen"'>
+                     <mets:fptr FILEID="FILE_audio_mp3_01_Bargheer"/>
+                     <mets:fptr FILEID="FILE_audio_ogg_01_Bargheer"/>
+                  </mets:div>
+                  <mets:div ID="LOG_SECTION_10_1_2" ORDER="2" TYPE="recording" LABEL='Nr. 2: "Nun ein Scherflein in die Runde"'>
+                     <mets:fptr FILEID="FILE_audio_mp3_02_Bargheer"/>
+                     <mets:fptr FILEID="FILE_audio_ogg_02_Bargheer"/>
+                  </mets:div>
+                  <mets:div ID="LOG_SECTION_10_1_3" ORDER="3" TYPE="recording" LABEL='Nr. 3: "Musikanten wollen wandern"'>
+                     <mets:fptr FILEID="FILE_audio_mp3_03_Bargheer"/>
+                     <mets:fptr FILEID="FILE_audio_ogg_03_Bargheer"/>
+                  </mets:div>
+                  <mets:div ID="LOG_SECTION_10_1_4" ORDER="4" TYPE="recording" LABEL='Nr. 4: "Am Markte bei der Kirchen"'>
+                     <mets:fptr FILEID="FILE_audio_mp3_04_Bargheer"/>
+                     <mets:fptr FILEID="FILE_audio_ogg_04_Bargheer"/>
+                  </mets:div>
+                  <mets:div ID="LOG_SECTION_10_1_5" ORDER="5" TYPE="recording" LABEL='Nr. 5: "Weiter geht’s und immer weiter" und Nr. 6: "Nun geht der Mond zur Wolkennacht"'>
+                     <mets:fptr FILEID="FILE_audio_mp3_05_Bargheer"/>
+                     <mets:fptr FILEID="FILE_audio_ogg_05_Bargheer"/>
+                  </mets:div>
+                  <mets:div ID="LOG_SECTION_10_1_6" ORDER="6" TYPE="recording" LABEL='Nr. 1 "Will die Rose firsch erblühn" (Text: Julius Kessler)'>
+                     <mets:fptr FILEID="FILE_audio_mp3_06_Bargheer"/>
+                     <mets:fptr FILEID="FILE_audio_ogg_06_Bargheer"/>
+                  </mets:div>
+                  <mets:div ID="LOG_SECTION_10_1_7" ORDER="7" TYPE="recording" LABEL='Nr. 2 "O könnt ich zu dir fliegen" (Text: Max von Schenkendorf)'>
+                     <mets:fptr FILEID="FILE_audio_mp3_07_Bargheer"/>
+                     <mets:fptr FILEID="FILE_audio_ogg_07_Bargheer"/>
+                  </mets:div>
+                  <mets:div ID="LOG_SECTION_10_1_8" ORDER="8" TYPE="recording" LABEL='Nr. 3 "Wär ich ein Stern" (Text: aus Jean Pauls Flegeljahren)'>
+                     <mets:fptr FILEID="FILE_audio_mp3_08_Bargheer"/>
+                     <mets:fptr FILEID="FILE_audio_ogg_08_Bargheer"/>
+                  </mets:div>
+                  <mets:div ID="LOG_SECTION_10_1_9" ORDER="9" TYPE="recording" LABEL='Nr. 4 Lebewohl (Wanderlieder Nr. 1) "Lebe wohl, mein Lieb!" (Text: Ludwig Uhland)'>
+                     <mets:fptr FILEID="FILE_audio_mp3_09_Bargheer"/>
+                     <mets:fptr FILEID="FILE_audio_ogg_09_Bargheer"/>
+                  </mets:div>
+                  <mets:div ID="LOG_SECTION_10_1_10" ORDER="10" TYPE="recording" LABEL='Nr. 5 In der Ferne "Will ruhen unter den Bäumen hier" (Text: Ludwig Uhland)'>
+                     <mets:fptr FILEID="FILE_audio_mp3_10_Bargheer"/>
+                     <mets:fptr FILEID="FILE_audio_ogg_10_Bargheer"/>
+                  </mets:div>
+               </mets:div>
+            </mets:div>
+            <mets:div ID="LOG_SECTION_11" ORDER="11" TYPE="section" LABEL="Bildmaterial">
+               <mets:div ID="LOG_SECTION_11_1" ORDER="1" TYPE="text" LABEL="Übersicht Bildmaterial">
+                  <mets:fptr FILEID="FILE_texts_text_008"/>
+               </mets:div>
+            </mets:div>
+         </mets:div>
+      </mets:div>
+   </mets:structMap>
+</mets:mets>
